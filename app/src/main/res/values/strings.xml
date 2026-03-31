@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Todo App V2</string>
+    <string name="notification_channel_name">Game Status</string>
+    <string name="notification_channel_desc">Hiển thị trạng thái game Tic Tac Toe</string>
+    <string name="open_drawer">Mở Menu</string>
+    <string name="close_drawer">Đóng Menu</string>
+</resources>

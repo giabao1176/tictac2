@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Xóa tất cả task đã hoàn thành -->
+    <item
+        android:id="@+id/action_clear_done"
+        android:title="🗑 Xóa task đã xong"
+        android:icon="@android:drawable/ic_menu_delete"
+        app:showAsAction="ifRoom" />
+
+    <!-- Lịch sử / Thống kê -->
+    <item
+        android:id="@+id/action_history"
+        android:title="📊 Thống kê"
+        android:icon="@android:drawable/ic_menu_recent_history"
+        app:showAsAction="ifRoom" />
+
+    <!-- Thông báo -->
+    <item
+        android:id="@+id/action_sound"
+        android:title="🔔 Tắt thông báo"
+        android:icon="@android:drawable/ic_lock_silent_mode"
+        app:showAsAction="ifRoom" />
+
+    <!-- Xuất CSV -->
+    <item
+        android:id="@+id/action_export"
+        android:title="📤 Xuất CSV"
+        android:icon="@android:drawable/ic_menu_share"
+        app:showAsAction="never" />
+
+    <!-- Sync bật/tắt -->
+    <item
+        android:id="@+id/action_sync"
+        android:title="🔄 Bật Auto-Sync"
+        android:icon="@android:drawable/ic_menu_rotate"
+        app:showAsAction="never" />
+
+    <!-- Rung -->
+    <item
+        android:id="@+id/action_vibration"
+        android:title="📳 Tắt Rung"
+        android:icon="@android:drawable/ic_menu_call"
+        app:showAsAction="never" />
+
+    <!-- Hoàn tác -->
+    <item
+        android:id="@+id/action_undo"
+        android:title="↩ Hoàn tác"
+        android:icon="@android:drawable/ic_menu_revert"
+        app:showAsAction="never" />
+
+    <!-- Đăng xuất -->
+    <item
+        android:id="@+id/action_logout"
+        android:title="🚪 Đăng xuất"
+        android:icon="@android:drawable/ic_menu_close_clear_cancel"
+        app:showAsAction="never" />
+
+</menu>

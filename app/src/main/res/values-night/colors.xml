@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ─── Dark Indigo Palette (Night Mode) ─── -->
+
+    <!-- Base -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- Primary backgrounds (Dark Mode) -->
+    <color name="color_primary">#FF0F0F1A</color>           <!-- Dark navy – Nền App -->
+    <color name="color_primary_variant">#FF1A1A2E</color>   <!-- Nền card/toolbar -->
+    <color name="color_secondary">#FF16213E</color>         <!-- Filter bar / surface phụ -->
+    <color name="color_surface">#FF1A1A2E</color>           <!-- Card / Dialog – dark -->
+    <color name="color_on_surface">#FFFFFFFF</color>        <!-- Text trắng trên nền tối -->
+
+    <!-- Accent – giữ nguyên tím điện, vẫn nổi trên dark -->
+    <color name="color_accent">#FF8B83FF</color>            <!-- Indigo sáng hơn cho dark mode -->
+    <color name="color_accent_dark">#FF6C63FF</color>       <!-- Indigo nhạt hơn (pressed) -->
+    <color name="color_accent2">#FF9C7DFF</color>           <!-- Deep Purple accent phụ -->
+    <color name="color_accent_light">#FF9B97FF</color>      <!-- Accent nhạt cho chip -->
+
+    <!-- Text -->
+    <color name="color_text_primary">#FFFFFFFF</color>      <!-- Trắng – Text chính -->
+    <color name="color_text_secondary">#FFCCCCE8</color>    <!-- Xanh nhạt – Text phụ -->
+    <color name="color_hint">#FF7878A0</color>              <!-- Hint / placeholder -->
+
+    <!-- Priority indicator colors – giữ sáng để nổi trên nền tối -->
+    <color name="color_priority_high">#FFFF5370</color>     <!-- Coral Red – HIGH -->
+    <color name="color_priority_medium">#FFFFCB6B</color>   <!-- Amber – MEDIUM -->
+    <color name="color_priority_low">#FFC3E88D</color>      <!-- Lime – LOW -->
+
+    <!-- Status colors -->
+    <color name="color_player_x">#FFFF5370</color>
+    <color name="color_player_o">#FFC3E88D</color>
+
+    <!-- Timer / Sync -->
+    <color name="color_timer_normal">#FF8B83FF</color>
+    <color name="color_timer_warning">#FFFFCB6B</color>
+    <color name="color_timer_danger">#FFFF5370</color>
+
+    <!-- UI & Dividers -->
+    <color name="color_card_bg">#FF1A1A2E</color>
+    <color name="color_card_stroke">#FF2D2D52</color>
+    <color name="color_divider">#FF2D2D52</color>
+
+    <!-- Teal alias -->
+    <color name="teal_200">#FF80CBC4</color>
+    <color name="teal_700">#FF4DB6AC</color>
+    <color name="purple_200">#FFCE93D8</color>
+    <color name="purple_500">#FFB39DDB</color>
+    <color name="purple_700">#FF9575CD</color>
+
+    <!-- Buttons -->
+    <color name="color_btn_default">#FF2D2D52</color>
+    <color name="color_btn_x">#33FF5370</color>
+    <color name="color_btn_o">#33C3E88D</color>
+</resources>

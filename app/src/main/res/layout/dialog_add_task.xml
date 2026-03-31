@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@color/color_surface"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Thêm Task mới"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/color_text_primary"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Title -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/til_task_title"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Tiêu đề task *"
+        app:boxStrokeColor="@color/color_accent"
+        app:hintTextColor="@color/color_text_secondary">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/et_task_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/color_text_primary"
+            android:maxLines="2" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Description -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/til_task_desc"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:hint="Mô tả chi tiết (tùy chọn)"
+        app:boxStrokeColor="@color/color_accent"
+        app:hintTextColor="@color/color_text_secondary">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/et_task_desc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/color_text_primary"
+            android:minLines="3"
+            android:gravity="top|start"
+            android:inputType="textMultiLine" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Priority -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mức độ ưu tiên"
+        android:textColor="@color/color_text_secondary"
+        android:textStyle="bold"
+        android:textSize="14sp"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="8dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_priority_low"
+            style="@style/TodoButton.Outlined"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp"
+            android:text="🟢 Thấp"
+            android:textSize="12sp"
+            app:strokeColor="@color/teal_700"
+            android:textColor="@color/teal_700" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_priority_medium"
+            style="@style/TodoButton.Primary"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="4dp"
+            android:text="🟡 Trung"
+            android:textSize="12sp"
+            app:backgroundTint="@color/color_priority_medium" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_priority_high"
+            style="@style/TodoButton.Outlined"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_marginStart="4dp"
+            android:text="🔴 Cao"
+            android:textSize="12sp"
+            app:strokeColor="@color/color_priority_high"
+            android:textColor="@color/color_priority_high" />
+    </LinearLayout>
+
+    <!-- Category + Deadline row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="20dp">
+
+        <!-- Category spinner -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/til_category"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="12dp"
+            android:hint="Danh mục"
+            app:boxStrokeColor="@color/color_accent"
+            app:hintTextColor="@color/color_text_secondary">
+
+            <AutoCompleteTextView
+                android:id="@+id/et_category"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/color_text_primary"
+                android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Deadline button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_pick_deadline"
+            style="@style/TodoButton.Outlined"
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            android:layout_weight="1"
+            android:text="📅 Chọn hạn"
+            android:textSize="12sp"
+            app:cornerRadius="4dp"
+            app:strokeColor="@color/color_hint"
+            android:textColor="@color/color_text_secondary" />
+    </LinearLayout>
+
+    <!-- Deadline display -->
+    <TextView
+        android:id="@+id/tv_selected_deadline"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="@color/color_priority_medium"
+        android:textStyle="bold"
+        android:textSize="14sp"
+        android:gravity="end"
+        android:layout_marginTop="8dp"
+        android:visibility="gone" />
+
+</LinearLayout>

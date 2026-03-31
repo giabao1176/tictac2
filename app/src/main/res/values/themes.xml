@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ─── App Theme: Light Indigo Professional ─── -->
+    <style name="Theme.Project6" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/color_accent</item>
+        <item name="colorPrimaryVariant">@color/color_accent_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/color_accent2</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:windowBackground">@color/color_primary</item>
+        <item name="colorSurface">@color/color_surface</item>
+        <item name="colorOnSurface">@color/color_text_primary</item>
+        <item name="android:statusBarColor">@color/color_accent_dark</item>
+        <item name="android:navigationBarColor">@color/color_primary</item>
+        <item name="android:colorBackground">@color/color_primary</item>
+        <item name="colorControlHighlight">#225C6BC0</item>
+    </style>
+
+    <!-- Card -->
+    <style name="TodoCard" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">3dp</item>
+        <item name="cardBackgroundColor">@color/color_surface</item>
+        <item name="strokeColor">@color/color_card_stroke</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <!-- Primary filled button -->
+    <style name="TodoButton.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="cornerRadius">28dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.03</item>
+        <item name="backgroundTint">@color/color_accent</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:paddingVertical">12dp</item>
+    </style>
+
+    <!-- Outlined button -->
+    <style name="TodoButton.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="cornerRadius">28dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="strokeColor">@color/color_card_stroke</item>
+        <item name="android:textColor">@color/color_text_primary</item>
+    </style>
+
+    <!-- Filter chip button -->
+    <style name="TodoFilterButton" parent="Widget.MaterialComponents.Button">
+        <item name="cornerRadius">20dp</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="backgroundTint">@color/color_accent</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <!-- ─── Legacy styles kept for compatibility ─── -->
+    <style name="TicTacToeButton" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:layout_width">100dp</item>
+        <item name="android:layout_height">100dp</item>
+        <item name="android:textSize">44sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="strokeColor">@color/color_accent</item>
+        <item name="strokeWidth">1.5dp</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="android:textColor">@color/color_accent</item>
+        <item name="backgroundTint">@color/color_surface</item>
+    </style>
+
+    <style name="ActionButton" parent="Widget.MaterialComponents.Button">
+        <item name="cornerRadius">24dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+
+    <style name="OutlinedSmallButton" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="cornerRadius">20dp</item>
+        <item name="strokeColor">@color/color_accent</item>
+        <item name="android:textColor">@color/color_accent</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+</resources>

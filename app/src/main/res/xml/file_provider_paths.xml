@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    FileProvider paths configuration.
+    Cho phép chia sẻ file CSV từ thư mục cache ra các ứng dụng khác (share via Intent).
+    Authority: hcmute.edu.vn.dang_gia_huy.fileprovider
+-->
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- cache-dir: context.cacheDir → /data/data/<package>/cache -->
+    <cache-path
+        name="game_exports"
+        path="exports/" />
+</paths>

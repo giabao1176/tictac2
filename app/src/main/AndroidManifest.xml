@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
+
+    <application
+        android:name=".TodoApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Project6">
+
+        <!-- ─── Activities ─── -->
+
+        <!-- LoginActivity – màn hình khởi động -->
+        <activity
+            android:name=".ui.LoginActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.Project6">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- RegisterActivity -->
+        <activity
+            android:name=".ui.RegisterActivity"
+            android:exported="false"
+            android:label="Đăng ký"
+            android:theme="@style/Theme.Project6" />
+
+        <!-- MainActivity – màn hình chính To-Do -->
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="false"
+            android:label="My To-Do List"
+            android:theme="@style/Theme.Project6" />
+
+        <activity
+            android:name=".ui.PomodoroActivity"
+            android:exported="false"
+            android:label="Đồng hồ Pomodoro"
+            android:theme="@style/Theme.Project6" />
+
+        <activity
+            android:name=".ui.StatsActivity"
+            android:exported="false"
+            android:label="Thống kê &amp; Xuất CSV"
+            android:theme="@style/Theme.Project6" />
+
+        <activity
+            android:name=".ui.ProfileActivity"
+            android:exported="false"
+            android:label="Tài khoản"
+            android:theme="@style/Theme.Project6" />
+
+        <!-- ─── Services ─── -->
+
+        <!-- Service 1 – Bound Service quản lý task list -->
+        <service
+            android:name=".services.TodoService"
+            android:enabled="true"
+            android:exported="false" />
+
+        <!-- Service 2 – Bound Service kiểm tra deadline -->
+        <service
+            android:name=".services.TodoReminderService"
+            android:enabled="true"
+            android:exported="false" />
+
+        <!-- Service 3 – Bound Service auto-sync -->
+        <service
+            android:name=".services.TodoSyncService"
+            android:enabled="true"
+            android:exported="false" />
+
+        <!-- Service 4 – Bound Service rung haptic -->
+        <service
+            android:name=".services.TodoVibrationService"
+            android:enabled="true"
+            android:exported="false" />
+
+        <!-- Service 5 – Foreground Service notification -->
+        <service
+            android:name=".services.TodoNotificationService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="todo_status_display" />
+        </service>
+
+        <!-- Service 6 – Bound Service lọc/sort task -->
+        <service
+            android:name=".services.TodoFilterService"
+            android:enabled="true"
+            android:exported="false" />
+
+        <!-- Service 7 – Bound Service undo thao tác -->
+        <service
+            android:name=".services.TodoUndoService"
+            android:enabled="true"
+            android:exported="false" />
+
+        <!-- FileProvider – Chia sẻ CSV -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_provider_paths" />
+        </provider>
+
+        <!-- ─── Content Providers ─── -->
+        <provider
+            android:name=".providers.TodoProvider"
+            android:authorities="hcmute.edu.vn.dang_gia_huy.provider.tasks"
+            android:exported="false"
+            tools:ignore="ExportedContentProvider" />
+
+        <provider
+            android:name=".providers.TodoCategoryProvider"
+            android:authorities="hcmute.edu.vn.dang_gia_huy.provider.categories"
+            android:exported="false" />
+
+        <provider
+            android:name=".providers.TodoStatsProvider"
+            android:authorities="hcmute.edu.vn.dang_gia_huy.provider.stats"
+            android:exported="false" />
+
+        <!-- NEW: TodoBackupProvider – Lưu lịch sử snapshot task theo ngày -->
+        <provider
+            android:name=".providers.TodoBackupProvider"
+            android:authorities="hcmute.edu.vn.dang_gia_huy.provider.backup"
+            android:exported="false" />
+
+        <!-- Receiver code has been removed -->
+
+    </application>
+
+</manifest>
